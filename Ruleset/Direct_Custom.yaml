@@ -53,4 +53,12 @@ payload:
   - 'autopatchos.starrails.com'
   - 'autopatchos.genshinimpact.com'
   - 'tracker.totheglory.im'
-  
+  - '+.checkip.dyndns.org'
+  - '+.checkipv6.dyndns.org'
+  - '+.checkip.synology.com'
+  - '+.ifconfig.co'
+  - '+.api.myip.com'
+  - '+.ip-api.com'
+  - '+.ipapi.co'
+  - '+.ip6.seeip.org'
+  - '+.members.3322.org'
